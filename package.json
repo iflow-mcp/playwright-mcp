@@ -1,5 +1,5 @@
 {
-  "name": "@playwright/mcp",
+  "name": "@iflow-mcp/playwright-mcp",
   "version": "0.0.32",
   "description": "Playwright Tools for MCP",
   "type": "module",
